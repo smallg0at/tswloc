@@ -412,7 +412,7 @@ key,source,target
 /E8B63A3B4C35D1A935C298BCF44E5B14,TPWS/AWS Isolation,
 /2D911601462023FD32388198CE5BC5C1,Tail,
 /E007B66D4E6A8277716735A2AF9936DF,Test,
-/0CA57BBB4EF64115C43EFD9E43DC8938,"The GSM-R has turned off. Bring the train to a stop. Once stopped, switch the GSM-R back on.",
+/EF1501134B969C97B573DBA72A4C8C23,"The GSM-R has turned off. Bring the train to a stop. Once stopped, switch the GSM-R back on.",
 /0DA103C447AE83A5EFCCECB9A80358F6,"The Pantograph has dropped. Bring the train to a stop. Once stopped, set reverser to neutral and then try raising the pantograph.",
 /842C6D38457725D270FC86A185D4F9AA,The Windshield Wiper appears to have become stuck.,
 /2E31D363492442ECF22BB288CE790797,The fault has been fixed.,

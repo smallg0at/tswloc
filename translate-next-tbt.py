@@ -1,6 +1,5 @@
 GLOSSARY_FILE = "glossary.csv"
 TARGET_LANG = "zh-CN"
-FILE = "NWB_DB_BR440_translated.csv"
 
 import pandas as pd
 from google.cloud import translate_v2 as translate
@@ -205,12 +204,20 @@ def translate_tsw_csv(input_file, output_file, target_lang="zh-CN", auto_continu
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "file",
+        metavar="FILE",
+        help="要翻译的 CSV 文件名（默认在 csv/ 目录下查找），也可给出完整路径",
+    )
     parser.add_argument("--yes", "-y", action="store_true", help="Auto continue after first batch")
     args = parser.parse_args()
 
     auto_continue = args.yes or os.environ.get("AUTO_CONTINUE", "0") == "1"
 
-    file = os.path.join("csv", FILE)
+    if not args.file.strip():
+        parser.error("必须提供 FILE")
+
+    file = args.file if os.path.dirname(args.file) else os.path.join("csv", args.file)
     out_file = file.replace(".locres.csv", "_tbt_translated.csv")
     config = {
         "input_file": file,
