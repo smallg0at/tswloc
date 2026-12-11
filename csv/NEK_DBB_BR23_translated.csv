@@ -13,13 +13,13 @@
 /1B04826A446F26CC4834E5936D1B2997,====================,====================
 /41A998EC4150619E2ADBA59334285858,====================,====================
 /D96B44AD417143A7774E478A27A65129,A,A
-/4865B55A4805EEDFF6B4AEBA06E5FBC3,A (High Intensity),A（高亮度）
-/DCF8B79140F00C754208BC9A8D66D56B,A (High Intensity),A（高亮度）
+/4865B55A4805EEDFF6B4AEBA06E5FBC3,A (High Intensity),A（远光）
+/DCF8B79140F00C754208BC9A8D66D56B,A (High Intensity),A（远光）
 /0556D82247D1E73E2F0BEABFAF1DEA66,"A gauge glass has fractured, close the isolating valves to stop the cab filling withs steam!",水位计玻璃管已破裂，请关闭截断阀以防止驾驶室充满蒸汽！
 /9FBDEB0441D29ACB9F7824889FDBB560,"Active 1000Hz Magnet passed, press ackowledge within 4 seconds and slow to below 95kph in 20 seconds. If 500Hz is expected to be active slow to 65kph before reaching it.",已通过激活的 1000Hz 磁铁，请在 4 秒内按下确认并在 20 秒内减速至 95 公里/小时以下。如果预计 500Hz 磁铁处于激活状态，请在到达前减速至 65 公里/小时。
 /DAD50A43440BEB4CE50EA79B82C5B1A8,"Active 1000Hz Magnet passed, press ackowledge within 4 seconds and slow to below 95kph in 20 seconds. If 500Hz is expected to be active slow to 65kph before reaching it.",已通过激活的 1000Hz 磁铁，请在 4 秒内按下确认并在 20 秒内减速至 95 公里/小时以下。如果预计 500Hz 磁铁处于激活状态，请在到达前减速至 65 公里/小时。
 /8346F74D4EDA8A1B53129A9F6DBBF208,Apply {Application},施加 {Application}
-/1929352B423016B41935C89775E94CC8,"As you pick up speed, set the Reverser towards the centre Mid-Gear position to save steam pressure.",随着速度提升，将换向器朝中间的中位调节以节省蒸汽压力。
+/1929352B423016B41935C89775E94CC8,"As you pick up speed, set the Reverser towards the centre Mid-Gear position to save steam pressure.",随着速度提升，将回动装置朝中间的中位调节以节省蒸汽压力。
 /0B555D47443BD297EBF25D8DE27A5121,Ashpan,灰箱
 /1CB25D474938C87053844399A900E1BF,Ashpan / Tender Sprinkler Diverter Valve,灰箱/煤水车洒水转换阀
 /6E0A9A324E3779CCF0A67D8D416ACAF7,Ashpan/Tender Sprinkler Valve,灰箱/煤水车洒水阀
@@ -140,7 +140,7 @@
 /FB32924E41D9A633D52AFAB462345CE2,E,E
 /40CDEE3F4DFFD134C1C239A92706FAAD,Emergency,紧急
 /94B52AA742402FF937602A9DFB9EE6D1,Enabled,已启用
-/A022EBB04B6117573A450D9F81C05792,Exhaust Injector Water Valve,废气注水器水阀
+/A022EBB04B6117573A450D9F81C05792,Exhaust Injector Water Valve,乏汽注水器水阀
 /17C5145447B0347802EAEA826DE900E5,F,F
 /88C6281C4AD4DC21D647449DCB675FF6,Feed Pump Steam Valve,给水泵蒸汽阀
 /50918BAD401866C704A8EEBC2E395F5E,Feed Pump Water Isolation Valve,给水泵水截断阀
@@ -193,13 +193,13 @@
 /C1D5435247DD5B302AF796B33153B2D4,Goods/Pass Valve,货/客转换阀
 /FD72A26D43A51F924B086DA57FA668A6,H,H
 /589CD7264B9FA46D84C0BBBCDC6ADC6F,Hand Brake,手制动
-/C34EC4CA4204F5D5929C1B8C25154402,Headcode: {0},车次代码：{0}
+/C34EC4CA4204F5D5929C1B8C25154402,Headcode: {0},列首信号：{0}
 /2F3A98454F8EC1ED7D6414BB7B026E06,Headout Left,向左探头
 /46710AAA46D2B07D865491AF1365ADE7,Headout Right,向右探头
 /28554A7D45D9DC7B114559813A1456BA,"Henschel-Werke, Arn. Jung, Krupp, Maschinenfabrik Eßlingen 1950-1959",亨舍尔工厂、阿诺德·荣格、克虏伯、埃斯林根机械厂 1950-1959
 /CC479872479EF5FA13216E8841507F9C,"Henschel-Werke, Arn. Jung, Krupp, Maschinenfabrik Eßlingen 1950-1959",亨舍尔工厂、阿诺德·荣格、克虏伯、埃斯林根机械厂 1950-1959
-/D2C2E7484E032755ED31DA90053BBE87,High Intensity,高亮度
-/961559D1484C62F8324AA68811CFDA06,High Intensity Headlamp,高亮度头灯
+/D2C2E7484E032755ED31DA90053BBE87,High Intensity,远光
+/961559D1484C62F8324AA68811CFDA06,High Intensity Headlamp,远光头灯
 /1C18C026445E179866288999A86BB4E1,Hit,敲击
 /FF6620214808A7C000262981BEECC38D,Hit Compressor Governor,敲击空压机调压器
 /98D1FEFF4364A789215ACA8B5D3F3B50,Hit Cylinder Drain Valve,敲击汽缸排水阀
@@ -210,7 +210,7 @@
 /C43B89AF4B86610B476DC6B5571B25AC,Indusi Acknowledge,Indusi 确认
 /EB1D92914AAB103F20F2888F2C9005D4,Indusi Isolation Valve,Indusi 隔离阀
 /E902D75F474D74278A5C12BA019F2CE7,Indusi Mode Selector,Indusi 模式选择器
-/C8F90D634CB43E4E056ACBA5E622278F,Indusi Override,Indusi 越行
+/C8F90D634CB43E4E056ACBA5E622278F,Indusi Override,Indusi 指令
 /3FBBA8894B77326CCD2E10BA954BB25D,Indusi Release,Indusi 缓解
 /BFAC09244C3FE80A08B28196FD21823B,Injector,注水器
 /2364EE2643312D7BBE7ABEBF1780B5ED,Injector Clack Isolating Valve,注水器止回阀隔离阀
@@ -322,8 +322,8 @@
 /F31849BD4C9362659492F4A1F4E01F6B,Release {Release},缓解 {Release}
 /ABE7B5914CAC0A572FFE3AA209FF1F46,Release/Running,缓解/运行
 /950B079B4AD011132CD1E2A7E5BE8529,Reverse,向后
-/8EF0673E4EB192D5200373973B0AE2A0,Reverser,反向器
-/F91985A44C656F4329E1958B40CC46CF,Reverser,反向器
+/8EF0673E4EB192D5200373973B0AE2A0,Reverser,回动装置
+/F91985A44C656F4329E1958B40CC46CF,Reverser,回动装置
 /1907211347A158C41CCB8B97F1E4A841,Right,右
 /95903DC64522ACE450F52AA0E741A699,Right Damper,右侧风门
 /1293C3FB42D1B15C3D413FB24F8EE96F,Roof Vent,车顶通风口
@@ -362,8 +362,8 @@
 /FB78F9AF4556CDD173E7FEADAFAC2D7F,Steam Heating Regulating Valve,蒸汽供暖调节阀
 /E4D2A71B4ACEE756E57E5EA49E7AA761,Steam Turret Isolation Valve,分汽箱隔离阀
 /36D250154BC9B3FBA9B72F85BBA239B7,"Steam pressure is too low, set the Regulator to Closed and allow pressure to build back up.",蒸汽压力过低，请将调节阀设为关闭以让压力回升。
-/7AF23EA944B16F61C0718BA7C57B885A,Step Left,向左一步
-/496E5D584C5FD765E23EA38227D3F384,Step Right,向右一步
+/7AF23EA944B16F61C0718BA7C57B885A,Step Left,左侧踏板
+/496E5D584C5FD765E23EA38227D3F384,Step Right,右侧踏板
 /DD99DC5A48C5A2D7525EC2BD516C6B1A,Tender,煤水车
 /1AE3AD3948DD4A1D644C1B9146424460,Tender Direct Brake Isolating Valve,煤水车直通制动隔离阀
 /0315A7894E471C49B3F1BDA98762FC81,"The Compressor Governor appears to be stuck, give it a clout to free it up.",空气压缩机调压器似乎卡住了，敲击一下使其恢复正常。
@@ -403,8 +403,8 @@
 /1E2287444C448AC92A385680AC2F1D1B,Water Tank,水箱
 /F71F0307453B022643308DB76B22937F,Water Tank,水箱
 /6D91B4D44BC21ACFF4356AB5AA720546,Water Tank Filler,水箱注水口
-/1B09AB57480C6AEEBF008C9E226226D3,"When setting off, set the Reverser to Backwards 75 to get maximum torque.",发车时，将换向器设为后退 75 以获得最大扭矩。
-/72D01FEC40149A424088999BDD23352B,"When setting off, set the Reverser to Forwards 75 to get maximum torque.",发车时，将换向器设为前进 75 以获得最大扭矩。
+/1B09AB57480C6AEEBF008C9E226226D3,"When setting off, set the Reverser to Backwards 75 to get maximum torque.",发车时，将回动装置设为后退 75 以获得最大扭矩。
+/72D01FEC40149A424088999BDD23352B,"When setting off, set the Reverser to Forwards 75 to get maximum torque.",发车时，将回动装置设为前进 75 以获得最大扭矩。
 /666625C447D62C6FDD8A139FA6D4167A,"When setting off, use two long whistle blast signals to the banking locomotive to release the brakes.",发车时，向补机鸣两长声汽笛信号，示意其缓解制动。
 /7E6F8EF048452004EFE1FABB136B4BE8,Whistle,汽笛
 /595AD9194E4CD282850C6EBE297B3365,Whistle Isolation Valve,汽笛隔离阀
@@ -418,7 +418,7 @@ Dispatcher/Denied request pass signal (junctions),Denied. Check switches.,已拒
 Dispatcher/Denied request pass signal,Denied. Dispatcher is unable to authorize movements.,已拒绝，调度员无法授权此次调动
 Dispatcher/Denied request pass signal (too far),Denied. Move up to the signal and wait.,已拒绝，请前进至信号灯处等待
 Dispatcher/Denied request pass signal (no route),Denied. No route available,已拒绝，没有可用路径
-Dispatcher/Denied request pass signal (service),Denied. Service not authorized in signalled area.,已拒绝，信号区域内未授权提供服务
+Dispatcher/Denied request pass signal (service),Denied. Service not authorized in signalled area.,已拒绝，该车次未获准在信号区域内运行
 Dispatcher/Denied request pass signal (train ahead),Denied. Train in section ahead.,已拒绝，前方区段有列车
 Dispatcher/Denied request pass signal (wait signal),Denied. Wait for signal to change.,已拒绝，请等待信号改变
 Dispatcher/Denied request pass signal (off path),Denied. Your train appears to be off path.,已拒绝，您的列车似乎偏离了预定轨道

@@ -256,10 +256,10 @@
 /B53C32F445149F6D6BEB19B7F4EE6E77,DC 954 [FRANKENLAND] - Nürnberg Hbf to Saarbrücken Hbf,DC 954 [弗兰肯之地] - 纽伦堡主火车站 → 萨尔布吕肯主火车站
 /EA71A0AB4BC59E855320489ED54958DA,DC 954 [FRANKENLAND] - Nürnberg Hbf to Saarbrücken Hbf,DC 954 [弗兰肯之地] - 纽伦堡主火车站 → 萨尔布吕肯主火车站
 /24A0FD14465A1E379A835D840087464B,DC 955 [PFÄLZERLAND] - Saarbrücken Hbf to Nürnberg Hbf,DC 955 [普法尔茨之地] - 萨尔布吕肯主火车站 → 纽伦堡主火车站
-/1F2C58C548C03475AEB8B5B1E09092D8,DECREASE REVERSER,减小换向器档位
-/CCDE4A5349CE0E17DB27879E41ABC1F4,DECREASE REVERSER,减小换向器档位
-/4E29384646402D032AB67197706B8124,DIRECT BRAKE,直接制动
-/BD3BE5D74F3B4E15ED96619D66A93D19,DIRECT BRAKE,直接制动
+/1F2C58C548C03475AEB8B5B1E09092D8,DECREASE REVERSER,减小回动装置档位
+/CCDE4A5349CE0E17DB27879E41ABC1F4,DECREASE REVERSER,减小回动装置档位
+/4E29384646402D032AB67197706B8124,DIRECT BRAKE,直通制动
+/BD3BE5D74F3B4E15ED96619D66A93D19,DIRECT BRAKE,直通制动
 /A941AA2B4FB879B462D9E6BEB4F78457,DISEMBARK,下车
 /388D632448556119B9AF0FBEE2AFD8E0,Deliver the coaches to Heidelberg Hbf ready to form a service.,将客车车厢送至海德堡主火车站，准备编组执行班次。
 /B33AC3C84D08217118EF858F959AAAD7,"Deliver these wagons across to the Betriebswerk sidings, where they will be taken around to the main yard later today.",将这些货车送过线至机务段侧线，稍后它们将被调往主站场。
@@ -326,7 +326,7 @@
 /4584C14D4414F82C48FBD0AD5822311B,Drive this Fernzug from Neckarelz to Heidelberg Hbf.,驾驶这趟长途列车从内卡雷尔茨前往海德堡主火车站。
 /4F4FFAAA4E7B230E6732F9B55FAABBBC,Drive this Nahverkehrszug from Eberbach to Heidelberg Hbf.,驾驶这趟近郊列车从埃伯巴赫前往海德堡主火车站。
 /7EB05B8F4F6F404C25585799619993CF,Drive this Nahverkehrszug from Eberbach to Neckarelz.,驾驶这趟近郊列车从埃伯巴赫前往内卡雷尔茨。
-/8FFB37F34EFD52A774A6CDA92C54E42C,Drive this Nahverkehrszug from Eilzug to Heidelberg Hbf.,驾驶这趟近郊列车从普快列车前往海德堡主火车站。
+/8FFB37F34EFD52A774A6CDA92C54E42C,Drive this Nahverkehrszug from Eilzug to Heidelberg Hbf.,驾驶这趟近郊列车前往海德堡主火车站。
 /C86EEF65455371606FCA89AB853E878B,Drive this Nahverkehrszug from Heidelberg Hbf to Eberbach.,驾驶这趟近郊列车从海德堡主火车站前往埃伯巴赫。
 /EAA9FE4E4BE2B52353191295B53FC9DF,Drive this Nahverkehrszug from Heidelberg Hbf to Eberbach.,驾驶这趟近郊列车从海德堡主火车站前往埃伯巴赫。
 /3A6A2D2B44DD9242BD8D069AE56D1A96,Drive this Nahverkehrszug from Heidelberg Hbf to Eberbach. This service switches over to 7313 to Mosbach.,驾驶这趟近郊列车从海德堡主火车站前往埃伯巴赫。该班次随后将切换为前往莫斯巴赫的 7313 次列车。
@@ -362,14 +362,14 @@
 /D6476244416593572A300FBDE57B9816,Drive this empty freight train from Heidelberg Rbf to Neckarelz.,驾驶这列空载货物列车从海德堡编组站前往内卡雷尔茨。
 /68B481C448CDEF126F71EF947D4C38B8,Drive this empty tanker train from Heidelberg Rbf to Neckarelz.,驾驶这列空载罐车列车从海德堡编组站前往内卡雷尔茨。
 /5D6213DA443D2AB9DE7F32A117493A99,Drive this empyt tanker train from Heidelberg Rbf to Neckarelz.,驾驶这列空载罐车列车从海德堡编组站前往内卡雷尔茨。
-/245DC91B448561BF2D85C0A10331A218,Drive this express train from Eberbach to Neckarelz.,驾驶这趟特快列车从埃伯巴赫前往内卡雷尔茨。
-/456BD8344C783177851A01A04D98E308,Drive this express train from Eberbach to Neckarelz.,驾驶这趟特快列车从埃伯巴赫前往内卡雷尔茨。
-/DA6EC07E4B93D94DD9A62C91654AC668,Drive this express train from Eberbach to Neckarelz.,驾驶这趟特快列车从埃伯巴赫前往内卡雷尔茨。
-/022934E94E8439E1166DB4996CED03B8,Drive this express train from Neckarelz to Eberbach.,驾驶这趟特快列车从内卡雷尔茨前往埃伯巴赫。
-/641D2E054E8AA6453DBB508114540AB0,Drive this express train from Neckarelz to Eberbach.,驾驶这趟特快列车从内卡雷尔茨前往埃伯巴赫。
-/ED76A1FB459F587136772B9A8E3B327C,Drive this express train from Neckarelz to Eberbach.,驾驶这趟特快列车从内卡雷尔茨前往埃伯巴赫。
-/F3016C064BABD585846A62A648292DD1,Drive this express train from Neckarelz to Eberbach.,驾驶这趟特快列车从内卡雷尔茨前往埃伯巴赫。
-/6F03F12B44576286751E119216E8DF32,Drive this express train from Neckargemünd to Heidelberg Hbf.,驾驶这趟特快列车从内卡格明德前往海德堡主火车站。
+/245DC91B448561BF2D85C0A10331A218,Drive this express train from Eberbach to Neckarelz.,驾驶这趟普快列车从埃伯巴赫前往内卡雷尔茨。
+/456BD8344C783177851A01A04D98E308,Drive this express train from Eberbach to Neckarelz.,驾驶这趟普快列车从埃伯巴赫前往内卡雷尔茨。
+/DA6EC07E4B93D94DD9A62C91654AC668,Drive this express train from Eberbach to Neckarelz.,驾驶这趟普快列车从埃伯巴赫前往内卡雷尔茨。
+/022934E94E8439E1166DB4996CED03B8,Drive this express train from Neckarelz to Eberbach.,驾驶这趟普快列车从内卡雷尔茨前往埃伯巴赫。
+/641D2E054E8AA6453DBB508114540AB0,Drive this express train from Neckarelz to Eberbach.,驾驶这趟普快列车从内卡雷尔茨前往埃伯巴赫。
+/ED76A1FB459F587136772B9A8E3B327C,Drive this express train from Neckarelz to Eberbach.,驾驶这趟普快列车从内卡雷尔茨前往埃伯巴赫。
+/F3016C064BABD585846A62A648292DD1,Drive this express train from Neckarelz to Eberbach.,驾驶这趟普快列车从内卡雷尔茨前往埃伯巴赫。
+/6F03F12B44576286751E119216E8DF32,Drive this express train from Neckargemünd to Heidelberg Hbf.,驾驶这趟普快列车从内卡格明德前往海德堡主火车站。
 /39F364E3436C6BD2A5CE22BAC4F342B8,Drive this freight train from Eberbach to Heidelberg Rbf.,驾驶这列货物列车从埃伯巴赫前往海德堡编组站。
 /4845B62142EBF7785FD4918AA6F632A0,Drive this freight train from Eberbach to Neckarelz,驾驶这列货物列车从埃伯巴赫前往内卡雷尔茨
 /BB9FE47A415B61734B3AC3ACD2414250,Drive this freight train from Heidelberg Rbf to Eberbach.,驾驶这列货物列车从海德堡编组站前往埃伯巴赫。
@@ -602,9 +602,9 @@
 /B60B2985487116ECD3ED469D2DE24768,HISTORY IS KEY,以史为钥
 /378652F2464970C35D1F5997EBDEB513,Heavy Metal,重金属
 /80291EFA430C4CC3580260B451908721,Heidelberg Hbf (Platform 4) - Neckarelz (Platform 2) [Express - main platforms],海德堡主火车站（4 号站台） → 内卡雷尔茨（2 号站台）[快车 - 主站台]
-/4B56A6544821E9B6DBAE33A0AA28BB36,Heidelberg Hbf (Platform 7) - Neckarelz (Platform 2) [Stopping - side platforms],海德堡主火车站（7 号站台） → 内卡雷尔茨（2 号站台）[站站停 - 侧线站台]
+/4B56A6544821E9B6DBAE33A0AA28BB36,Heidelberg Hbf (Platform 7) - Neckarelz (Platform 2) [Stopping - side platforms],海德堡主火车站（7 号站台） → 内卡雷尔茨（2 号站台）[站站停 - 侧式站台]
 /F76FDA1046FF3614230693AF4CF0C36C,Heidelberg Hbf (Platform 9b) - Neckarelz (Platform 2) [Express - main platforms],海德堡主火车站（9b 号站台） → 内卡雷尔茨（2 号站台）[快车 - 主站台]
-/CA4C425E4072F24ACF8A3AB7249F4EC6,Heidelberg Hbf (Platform 9b) - Neckarelz (Platform 2) [Stopping - side platforms],海德堡主火车站（9b 号站台） → 内卡雷尔茨（2 号站台）[站站停 - 侧线站台]
+/CA4C425E4072F24ACF8A3AB7249F4EC6,Heidelberg Hbf (Platform 9b) - Neckarelz (Platform 2) [Stopping - side platforms],海德堡主火车站（9b 号站台） → 内卡雷尔茨（2 号站台）[站站停 - 侧式站台]
 /4D29F78D490C820F515EBE8ABE5EE1DF,Heidelberg Hbf (Platform 9b) - Neckarelz (Platform 3) [Alternative arrival],海德堡主火车站（9b 号站台） → 内卡雷尔茨（3 号站台）[备选到站]
 /970F408547603446419386876A267307,Heidelberg Hbf (Platform 9b) - Neckargemuend (Platform 3) [Alternative arrival],海德堡主火车站（9b 号站台） → 内卡格明德（3 号站台）[备选到站]
 /A940ECBE479045C336A71ABEF89F257B,Heidelberg Hbf Pl 1,海德堡主火车站 1 号站台
@@ -714,8 +714,8 @@
 /003F73BC4554753FA1976899C2601516,Metro Loop Head Shunt,地铁环线牵出线
 /5825A2A149B8B03C0CB929848EC56AE3,Metro Loop Head Shunt,地铁环线牵出线
 /AA2461834662E7C6ADAC1ABB2C001BD2,"Most towns would be pleased with one castle. Neckarsteinach has four. The cliffside Burg Schadeck is known as the Swallow’s Nest, thanks to its precarious-looking position. Built in 1335, it has another unusual distinction: its builder only purchased the land after putting the castle on it.",大多数城镇有一座城堡就心满意足了，而内卡施泰纳赫有四座。悬崖边的沙德克城堡因其看似岌岌可危的位置而被称为“燕窝”。它建于 1335 年，还有一个不同寻常之处：建造者在把城堡建好之后才买下那块土地。
-/5AFE33254C984EB142B3CC98B9C93445,Move the Reverser into the full forward position. This ensures you will get the maximum amount of power to get the train moving. As you pick up speed you will need to move the reverser to reduce cut-off. This will also aid in steam efficiency.,将换向器移至全前位。这能确保你获得最大动力来使列车起步。随着速度提升，你需要移动换向器以减小进汽比率。这也有助于提高蒸汽利用效率。
-/B48768C94A536185E03B6AA5E819FDB8,Move the Reverser into the full forward position. This ensures you will get the maximum amount of power to get the train moving. As you pick up speed you will need to move the reverser to reduce cut-off. This will also aid in steam efficiency.,将换向器移至全前位。这能确保你获得最大动力来使列车起步。随着速度提升，你需要移动换向器以减小进汽比率。这也有助于提高蒸汽利用效率。
+/5AFE33254C984EB142B3CC98B9C93445,Move the Reverser into the full forward position. This ensures you will get the maximum amount of power to get the train moving. As you pick up speed you will need to move the reverser to reduce cut-off. This will also aid in steam efficiency.,将回动装置移至全前位。这能确保你获得最大动力来使列车起步。随着速度提升，你需要移动回动装置以减小进汽比率。这也有助于提高蒸汽利用效率。
+/B48768C94A536185E03B6AA5E819FDB8,Move the Reverser into the full forward position. This ensures you will get the maximum amount of power to get the train moving. As you pick up speed you will need to move the reverser to reduce cut-off. This will also aid in steam efficiency.,将回动装置移至全前位。这能确保你获得最大动力来使列车起步。随着速度提升，你需要移动回动装置以减小进汽比率。这也有助于提高蒸汽利用效率。
 /3F40CDFB473F210F2D5E7C825E230D6A,N 6972 - Empty Depot Move,N 6972 - 空车出入段
 /33AA6A074B4957246015B3B41418464D,N 7200 - Eberbach to Mannheim Hbf,N 7200 - 埃伯巴赫 → 曼海姆主火车站
 /19BF66E14DC19444FBD6B38E5492CFDB,N 7207/7212 [Part 1] - Change Ends at Heidelberg,N 7207/7212 [第 1 部分] - 在海德堡换端
@@ -1055,8 +1055,8 @@
 /5AA6732E41DBBDA12EEC26B0FBEF37C0,Press Up D-Pad to set the Reverser to Forward,按十字键上将换向器设为向前
 /39EA3CCF4C7C61CA46C6A885DE295A15,Press W to set the Reverser to Forward,按 W 键将换向器设为向前
 /E0C2AFF84A76098F1750DD8E21B8C313,Press W to set the Reverser to Forward,按 W 键将换向器设为向前
-/0F20E46D4A146CACDD7DADA1666AFD3C,Press X to switch brakes to direct brakes and use Left Bumper to release the brakes,按 X 键将制动切换为直接制动，并使用左肩键缓解制动
-/F44A054C4F3AA0418F47EA873631D8FF,Press X to switch brakes to direct brakes and use Left Trigger to apply the brakes,按 X 键将制动切换为直接制动，并使用左扳机键施加制动
+/0F20E46D4A146CACDD7DADA1666AFD3C,Press X to switch brakes to direct brakes and use Left Bumper to release the brakes,按 X 键将制动切换为直通制动，并使用左肩键缓解制动
+/F44A054C4F3AA0418F47EA873631D8FF,Press X to switch brakes to direct brakes and use Left Trigger to apply the brakes,按 X 键将制动切换为直通制动，并使用左扳机键施加制动
 /3D7A733645A8E754FEC9AFB7D488BAD9,Press Y to climb the ladder,按 Y 键爬上梯子
 /29A8DAE2496FB905FB5067832263505D,Press Y to sit in any available seat,按 Y 键坐在任意空座位上
 /E302BEA44EDD6C8B5E26C2AFC7B1C845,Press Y to sit in the Driver's seat,按 Y 键坐在司机座位上
@@ -1071,8 +1071,8 @@
 /6CC4BB7541BC190336F825951D5FB56C,Press right button to close the right side passenger doors,按右方向键关闭右侧客车门
 /422DC98D4519E6A7D224E9B1DC9FF3F1,Press right button to open the right side passenger doors,按右方向键打开右侧客车门
 /4CD2BD994F3BE21F5A8C39A261020B79,Press right button to open the right side passenger doors,按右方向键打开右侧客车门
-/2D182C6849EC05D8A5013DB77A27C555,Press square button to switch brakes to direct brakes and use L1 button to release the brakes,按方块键将制动切换为直接制动，并使用 L1 键缓解制动
-/537FCB0C4E71BD895BBB77A55CAB69FE,Press square button to switch brakes to direct brakes and use L2 button to apply the brakes,按方块键将制动切换为直接制动，并使用 L2 键施加制动
+/2D182C6849EC05D8A5013DB77A27C555,Press square button to switch brakes to direct brakes and use L1 button to release the brakes,按方块键将制动切换为直通制动，并使用 L1 键缓解制动
+/537FCB0C4E71BD895BBB77A55CAB69FE,Press square button to switch brakes to direct brakes and use L2 button to apply the brakes,按方块键将制动切换为直通制动，并使用 L2 键施加制动
 /BF041CC242267031766D0BB8B3C7EC2B,Press the 1 key to switch to Internal View,按 1 键切换至车内视角
 /7C13FC0B477C0A769DE0289BF893DC42,Press the 3 key to switch to the External View,按 3 键切换至车外视角
 /C8CEFE4B4BFE2BC87FC9DEAEF595E9FD,Press the 9 key to open/close the map,按 9 键打开/关闭地图
@@ -1097,11 +1097,11 @@
 /46B3E68945BECD36E122E787ACA4E147,REACH SPEED,达到速度
 /55DA9AA2433B23AE3DB8A7A57FA7C121,REGULATOR,调节阀
 /832236A04C437C40A2D049A621CFB42B,REGULATOR,调节阀
-/2CC13B56494EA887E939A6A0B055CF02,REVERSER,反向器
-/63C562204CE1AFD9CB071293D35DF286,REVERSER,反向器
-/B2570007454103C2631E5C83E05AFCEF,REVERSER,反向器
-/E371FE254CB9E8FB2D0DB684EFBD9FA6,REVERSER,反向器
-/E6648ED14247684E69DFB6A5938F3894,REVERSER,反向器
+/2CC13B56494EA887E939A6A0B055CF02,REVERSER,回动装置
+/63C562204CE1AFD9CB071293D35DF286,REVERSER,回动装置
+/B2570007454103C2631E5C83E05AFCEF,REVERSER,回动装置
+/E371FE254CB9E8FB2D0DB684EFBD9FA6,REVERSER,回动装置
+/E6648ED14247684E69DFB6A5938F3894,REVERSER,回动装置
 /1A9D947E4EA8735DC15F44946D64387B,REVERSER HANDLE,换向手柄
 /52127C5E40D612C6FA6216B3835F4880,RIGHT SIDE DOORS,右侧车门
 /633FF69045BA0F2F605ECCA42655FFCB,Reach a speed of 10MPH (16KM/H),加速至 10 英里/小时（16 公里/小时）
@@ -1109,9 +1109,9 @@
 /377BA4CB4522DEE74BCC059422133877,Reach a speed of 15MPH (24KM/H),加速至 15 英里/小时（24 公里/小时）
 /128AF4E846A6108FD12BAD94272A69BE,Reach a speed of 24 KM/H (15 MPH),加速至 24 公里/小时（15 英里/小时）
 /816EB56E4EB4300FC59695B077D8B63B,Reach a speed of 40MPH (64KM/H),加速至 40 英里/小时（64 公里/小时）
-/2777A8974DBBADA5D9E98AADA91263E9,Reduce the Reverser to 35%,将换向器调低至 35%
-/632741D34A5999C04CAFF5B0B25F3CCA,Reduce the Reverser to 35%,将换向器调低至 35%
-/CF41F280462D0203BC2B59B533DB40D1,Reduce the Reverser to 35%,将换向器调低至 35%
+/2777A8974DBBADA5D9E98AADA91263E9,Reduce the Reverser to 35%,将回动装置调低至 35%
+/632741D34A5999C04CAFF5B0B25F3CCA,Reduce the Reverser to 35%,将回动装置调低至 35%
+/CF41F280462D0203BC2B59B533DB40D1,Reduce the Reverser to 35%,将回动装置调低至 35%
 /C378E2854EC6136D2B683DBED068F564,"Remember, you can open doors by clicking on them with the mouse",请记住，您可以用鼠标点击车门来将其打开
 /BD130ACA41561618050BEB910896F07A,"Remember, you can open doors by looking at them and pressing A",请记住，您可以注视车门并按 A 键将其打开
 /72847C2F4C1C4F7F122F98ADC258FB2E,"Remember, you can open doors by looking at them and pressing the cross button",请记住，您可以注视车门并按叉键将其打开
@@ -1232,16 +1232,16 @@
 /7B5883B749BCED3C150A6CB25F402B0E,Set the Reverser to FORWARD,将换向器设至前进
 /859A1A13408E6809AB73C3ADA8EDF04C,Set the Reverser to FORWARD,将换向器设至前进
 /88961FA44753B16B0BFF3C898CB7549B,Set the Reverser to FORWARD,将换向器设至前进
-/85AA4D8E4456EF08DC43149445342547,Set the Reverser to FORWARD 50%,将换向器设至前进 50%
-/2B2C9F624063D34251884890956996E8,Set the Reverser to FORWARDS 75%,将换向器设至前进 75%
-/950CB3DD45D9BBD2FCE0AF96BF94479A,Set the Reverser to FORWARDS 75%,将换向器设至前进 75%
-/B0513CCF47678DB86066C1BFDFE7E0FB,Set the Reverser to FORWARDS 75%,将换向器设至前进 75%
-/CCBE7492486DC5A70A7C9F9802799131,Set the Reverser to FORWARDS 75%,将换向器设至前进 75%
+/85AA4D8E4456EF08DC43149445342547,Set the Reverser to FORWARD 50%,将回动装置设至前进 50%
+/2B2C9F624063D34251884890956996E8,Set the Reverser to FORWARDS 75%,将回动装置设至前进 75%
+/950CB3DD45D9BBD2FCE0AF96BF94479A,Set the Reverser to FORWARDS 75%,将回动装置设至前进 75%
+/B0513CCF47678DB86066C1BFDFE7E0FB,Set the Reverser to FORWARDS 75%,将回动装置设至前进 75%
+/CCBE7492486DC5A70A7C9F9802799131,Set the Reverser to FORWARDS 75%,将回动装置设至前进 75%
 /1A0F65F749FEC54C1C7448A6CE17893A,"Set the Reverser to Forward, this controls the direction of travel.",将换向器设至前进，这控制着行车方向。
 /2291D802402AF9A314BC9E8D9C104BC5,"Set the Reverser to Forward, this controls the direction of travel.",将换向器设至前进，这控制着行车方向。
-/E9A7F83F46845E2B090F2E9A13CF3D8C,Set the Reverser to MID-GEAR,将换向器设至中位
+/E9A7F83F46845E2B090F2E9A13CF3D8C,Set the Reverser to MID-GEAR,将回动装置设至中位
 /15E7DD7F4F0A018A402EBFB634D86DFC,Set the Reverser to REVERSE,将换向器设至后退
-/CA8A672241CE0A3A61137F8A1609645D,Set the Reverser to REVERSE 75%,将换向器设至后退 75%
+/CA8A672241CE0A3A61137F8A1609645D,Set the Reverser to REVERSE 75%,将回动装置设至后退 75%
 /1842AC7644B9D264C7FBA79E912BBFE4,Set the Signal Lights to HEADLIGHTS,将信号灯设至头灯
 /287AE9C84DA4B0CDDED906829536AEEC,Set the Signal Lights to HEADLIGHTS,将信号灯设至头灯
 /86CBCD994FE7193EA83180A3195AEA8D,Set the Signal Lights to HEADLIGHTS,将信号灯设至头灯
@@ -1342,8 +1342,8 @@
 /3B577E654547A50A5AEF1E81A9067B4A,"The Ohrsberg, Eberbach’s wooded hill, is a clue to a vanished river bend. The Neckar once curled around it, before abandoning that loop. The hill is ancient; the observation tower on top is rather newer, dating from 1970.",埃伯巴赫那座树木繁茂的小山奥尔斯贝格，见证了一段早已消失的河湾。内卡河曾经绕山而流，后来才改道舍弃了那处曲流。这座山历史悠久，山顶的观景塔则相对较新，建于 1970 年。
 /25BCA9EC43896ECF7B2783822B4C978E,The Regulator acts like the Throttle for steam locomotives. It controls how much steam is delivered into the cylinders.,调节阀相当于蒸汽机车的油门。它控制着进入汽缸的蒸汽量。
 /46C2728F4F1FEA8141084B828C0FE480,The Regulator acts like the Throttle for steam locomotives. It controls how much steam is delivered into the cylinders.,调节阀相当于蒸汽机车的油门。它控制着进入汽缸的蒸汽量。
-/8A48824F41CFB41B8A501A8F53D4F43D,The Reverser determines the direction of travel and how much steam is consumed as the locomotive moves.,换向器决定了行车方向以及机车运行时的蒸汽消耗量。
-/E85FCC2A41BC9C003F7174BD791DDA90,The Reverser determines the direction of travel and how much steam is consumed as the locomotive moves.,换向器决定了行车方向以及机车运行时的蒸汽消耗量。
+/8A48824F41CFB41B8A501A8F53D4F43D,The Reverser determines the direction of travel and how much steam is consumed as the locomotive moves.,回动装置决定了行车方向以及机车运行时的蒸汽消耗量。
+/E85FCC2A41BC9C003F7174BD791DDA90,The Reverser determines the direction of travel and how much steam is consumed as the locomotive moves.,回动装置决定了行车方向以及机车运行时的蒸汽消耗量。
 /07AA54FD492B60CDFD4C29AC391E1881,"The V100 is out of order, yet wagons still need to be delivered. Use the currently spare BR23 at Heidelberg to perform a local freight working.",V100 出现故障，但货车厢仍需送达。请使用目前停留在海德堡的备用 BR23 执行这次短途货运班次。
 /231626394DA63B3022D5B3B0C0AFD177,The are some freight wagons to couple to in the siding behind you.,你后方的侧线中有几节货车厢需要连挂。
 /54CB7DB64F85E520C208A2A7F381D25C,The are some freight wagons to couple to in the siding behind you.,你后方的侧线中有几节货车厢需要连挂。
@@ -1379,7 +1379,7 @@
 /1C9E4F5D4880D96C547C9D8FB322EE73,"To climb aboard, first open the cab door then use the steps",要登上驾驶室，请先打开驾驶室车门，然后使用登车踏板
 /5FD6CB1C470E7B5C92209399CF84FFEE,"To climb aboard, first open the cab door then use the steps",要登上驾驶室，请先打开驾驶室车门，然后使用登车踏板
 /F65C4FF449E362B152B0378031E2C15E,"To climb aboard, first open the cab door then use the steps",要登上驾驶室，请先打开驾驶室车门，然后使用登车踏板
-/850C2AF0404A44A44E70259841F42F4E,"Today a rake of E40's need to be transported along the Neckartalbahn. It's Halloween, a little stormy, and a little spooky.",今天需要沿内卡河谷铁路运送一列 E40 机车。适逢万圣夜，有点风雨交加，也有些诡异阴森。
+/850C2AF0404A44A44E70259841F42F4E,"Today a rake of E40's need to be transported along the Neckartalbahn. It's Halloween, a little stormy, and a little spooky.",今天需要沿内卡河谷铁路运送一列 E 040 敞车。适逢万圣夜，有点风雨交加，也有些诡异阴森。
 /0D53EC5148D05F46DC34769C44E81636,Today you're operating a fast service to Heidelberg. A coal shortage earlier in the day meant they were unable to refill your tender. Hopefully there is enough to get you to the depot.,今天你将驾驶一趟前往海德堡的快速列车。早些时候的煤炭短缺导致未能为你的煤水车加满煤。希望剩下的煤足够支撑你开到机务段。
 /4731F8F14B665368BE14F09798A2D803,Today you're operating an additional stopper towards Neckarelz. Climb aboard and get the loco ready to depart.,今天你将驾驶一趟开往内卡雷尔茨方向的加开站站停列车。登车并为机车做好发车准备。
 /8534EF2449AC6A114BF75F8A5B832100,Transport a rake of wagons along the Neckartalbahn during the night of Halloween. Hopefully things won't be too spooky...,在万圣夜沿内卡河谷铁路运送一列货车。希望一切不会太诡异……
@@ -1431,8 +1431,8 @@
 /A4C8F63A405DF4961612A18378260B63,Valley Express,河谷快车
 /0849647043EBFCC0269B458D1EBFB361,WAIT,等待
 /DE9BFB5147AE028F25CFDFA62D6C6AC9,Wait for the train to arrive,等待列车到达
-/699030D04F182AF7AB3CEE9A54C34E16,"We're starting to pick up speed, move the Reverser back towards Neutral. This reduces the amount of steam let into the cylinders and saves energy.",列车开始提速了，将换向器往中立位回调。这样可以减少进入汽缸的蒸汽量并节省能源。
-/F344210B46CA6D6DA15B5681F6B21E96,"We're starting to pick up speed, move the Reverser back towards Neutral. This reduces the amount of steam let into the cylinders and saves energy.",列车开始提速了，将换向器往中立位回调。这样可以减少进入汽缸的蒸汽量并节省能源。
+/699030D04F182AF7AB3CEE9A54C34E16,"We're starting to pick up speed, move the Reverser back towards Neutral. This reduces the amount of steam let into the cylinders and saves energy.",列车开始提速了，将回动装置往中位回调。这样可以减少进入汽缸的蒸汽量并节省能源。
+/F344210B46CA6D6DA15B5681F6B21E96,"We're starting to pick up speed, move the Reverser back towards Neutral. This reduces the amount of steam let into the cylinders and saves energy.",列车开始提速了，将回动装置往中位回调。这样可以减少进入汽缸的蒸汽量并节省能源。
 /3DCA47C2255C447E9CF07C28891E1511,"Welcome to Heidelberg Karlstor in nineteen seventy-four, beside Heidelberg’s historic old town. Ahead is a BR 23, ready to take you into the Neckar Valley as steam shares the railway with electric traction.",欢迎来到 1974 年的海德堡卡尔门，这里紧邻海德堡历史悠久的古城。前方是一台 BR 23 型蒸汽机车，正准备带你驶入内卡河谷，感受蒸汽机车与电力牵引共同驰骋在铁道上的时代。
 /A654B2734A50A81AFEBE9D9E52D4068B,"Welcome to Heidelberg Karlstor in nineteen seventy-four, beside Heidelberg’s historic old town. Ahead is a BR 23, ready to take you into the Neckar Valley as steam shares the railway with electric traction.",欢迎来到 1974 年的海德堡卡尔门，这里紧邻海德堡历史悠久的古城。前方是一台 BR 23 型蒸汽机车，正准备带你驶入内卡河谷，感受蒸汽机车与电力牵引共同驰骋在铁道上的时代。
 /60DD6593882A451BA8EBBDE340E5212F,"Welcome to the BR 23. In this introduction, you will learn to drive this German steam locomotive and work a passenger train.",欢迎体验 BR 23 型机车。在本介绍课程中，你将学习如何驾驶这台德国蒸汽机车并担当旅客列车牵引任务。
@@ -1459,7 +1459,7 @@
 /3D0006B449C08B9BF859B8A5ED257703,You can access the live map using the Touch Pad button. Use this to view the path of the train and set junctions as needed.,你可以按触摸板键打开实时地图。使用它可以查看列车进路并根据需要扳动道岔。
 /FFE40D5842196F2358DD93AF6590E267,You can access the live map using the touch pad button. Use this to view the path of the train and set junctions as needed.,你可以按触摸板键打开实时地图。使用它可以查看列车进路并根据需要扳动道岔。
 /6A8DB0144EDD0FCCC3CCD4936BC95769,You can also hold ; to release the brakes,你也可以按住 ; 键来缓解制动
-/27B702ED4A8F8E9EECD3D8B5A80A2ABA,You can also hold Left Bumper to release the brakes,你也可以按住左缓冲键来缓解制动
+/27B702ED4A8F8E9EECD3D8B5A80A2ABA,You can also hold Left Bumper to release the brakes,你也可以按住左肩键来缓解制动
 /C8ACCE3F4B78B4225D251F8F24BD78DB,You can also hold W to set the Reverser to Forward,你也可以按住 W 键将换向器设为向前位
 /C7548E7B4D318E0038B189B6DB5C98B0,You can also hold [ to release the brakes,你也可以按住 [ 键来缓解制动
 /F2B4270844B20B6D13BF35B0A689F36E,You can also hold ] to apply the brakes,你也可以按住 ] 键来施加制动
@@ -1520,11 +1520,11 @@
 /BD2BA7B94A59A416CC9454AFA97A0E28,You can also use R2 button to increase the Throttle and release the Brakes,你也可以使用 R2 键增大节流阀并缓解制动
 /39E89ADD402F79A52584B5B29B12F31D,You can also use R2 button to open the Regulator,你也可以使用 R2 键打开调节阀
 /3A9543604A0598CBCED86888D3371C47,You can also use R2 button to open the Regulator,你也可以使用 R2 键打开调节阀
-/084EF80746C4022BE06353A4767E42DA,You can also use Right Bumper to close the Regulator,你也可以使用右缓冲键关闭调节阀
-/DE6B0988418E0716DAA693A074B9ED8F,You can also use Right Bumper to decrease the Throttle and apply Braking,你也可以使用右缓冲键减小节流阀并施加制动
+/084EF80746C4022BE06353A4767E42DA,You can also use Right Bumper to close the Regulator,你也可以使用右肩键关闭调节阀
+/DE6B0988418E0716DAA693A074B9ED8F,You can also use Right Bumper to decrease the Throttle and apply Braking,你也可以使用右肩键减小节流阀并施加制动
 /F274F3BF4900078D22C6ED8585F7CFB6,You can also use Right Trigger to increase the Throttle and release the Brakes,你也可以使用右扳机键增大节流阀并缓解制动
 /B704C61348042E80763C44A2D0CAB7A8,You can also use Right Trigger to open the Regulator,你也可以使用右扳机键打开调节阀
-/580B96B7407BD9ACC162DA8D2F7F6932,You can also use left bumper to release the Train Brake,你也可以使用左缓冲键缓解列车制动
+/580B96B7407BD9ACC162DA8D2F7F6932,You can also use left bumper to release the Train Brake,你也可以使用左肩键缓解列车制动
 /A05C11A8418D289FE68308987BA0C7C7,You can also use left trigger to apply the Train Brake,你也可以使用左扳机施加列车制动
 /FCE3C95A4D3D98E9CCEFE6BC7471F232,You can also use right bumper to move the Tap Changer into the 0 position,你也可以使用右肩键将调压开关移至 0 位
 /6D52E7C74442ED31027DA98368250922,You can also use right trigger to apply power,你也可以使用右扳机施加牵引力
